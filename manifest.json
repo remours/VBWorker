@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "VBoost Worker",
+  "version": "1.0.0",
+  "description": "Otomasi task Instagram (Follow, Like, Like comment + screenshot) di VBoost.io.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://vboost.io/*",
+    "https://*.vboost.io/*",
+    "https://www.instagram.com/*",
+    "https://instagram.com/*",
+    "https://*.instagram.com/*"
+  ],
+  "background": {
+    "service_worker": "sw.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "VBoost Worker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
